@@ -1,0 +1,428 @@
+﻿▲ Next.js 16.2.2 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : 
+At D:\7.belajar\node\npx.ps
+1:29 char:3
++   & $NODE_EXE 
+$NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (:St  
+  ring) [], RemoteExcept   
+ ion
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+> Build error occurred
+Error: Turbopack build 
+failed with 4 errors:
+./src/components/About/Abou
+t.jsx:2:1
+Export SiCss3 doesn't 
+exist in target module
+  [90m 1 |[0m [32m"use 
+client"[0m;
+[31m[1m>[0m [90m 2 
+|[0m [36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 3 
+|[0m   
+[33mSiJavascript[0m, 
+[33mSiPython[0m, 
+[33mSiPostgresql[0m, 
+[33mSiHtml5[0m, 
+[33mSiCss3[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+[31m[1m>[0m [90m 4 
+|[0m   [33mSiReact[0m, 
+[33mSiNextdotjs[0m, 
+[33mSiNodedotjs[0m, 
+[33mSiExpress[0m, 
+[33mSiFlask[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+[31m[1m>[0m [90m 5 
+|[0m   [33mSiGit[0m, 
+[33mSiGithub[0m, [33mSiV
+isualstudiocode[0m, 
+[33mSiDocker[0m, 
+[33mSiFigma[0m, 
+[33mSiPostman[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 6 
+|[0m   
+[33mSiTensorflow[0m, 
+[33mSiOpencv[0m, 
+[33mSiPandas[0m, 
+[33mSiMysql[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 
+|[0m } [36mfrom[0m 
+[32m"react-icons/si"[0m;
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m 
+[36mimport[0m 
+[33mSectionTitle[0m 
+[36mfrom[0m [32m"@/compo
+nents/SectionTitle/SectionT
+itle"[0m;
+  [90m 9 |[0m 
+[36mimport[0m 
+[33mFadeContent[0m 
+[36mfrom[0m [32m"@/compo
+nents/reactbits/FadeContent
+"[0m;
+  [90m10 |[0m 
+[36mimport[0m 
+[33mAnimatedContent[0m, 
+{ [33mAnimatedItem[0m } 
+[36mfrom[0m [32m"@/compo
+nents/reactbits/AnimatedCon
+tent"[0m;
+
+The export SiCss3 was not 
+found in module [project]/n
+ode_modules/react-icons/si/
+index.mjs [app-client] 
+(ecmascript).
+Did you mean to import 
+SiCss?
+All exports of the module 
+are statically known (It 
+doesn't have dynamic 
+exports). So it's known 
+statically that the 
+requested export doesn't 
+exist.
+
+Import trace:
+  Server Component:
+    ./src/components/About/
+About.jsx
+    ./src/app/page.js
+
+
+./src/components/About/Abou
+t.jsx:2:1
+Export SiCss3 doesn't 
+exist in target module
+  [90m 1 |[0m [32m"use 
+client"[0m;
+[31m[1m>[0m [90m 2 
+|[0m [36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 3 
+|[0m   
+[33mSiJavascript[0m, 
+[33mSiPython[0m, 
+[33mSiPostgresql[0m, 
+[33mSiHtml5[0m, 
+[33mSiCss3[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+[31m[1m>[0m [90m 4 
+|[0m   [33mSiReact[0m, 
+[33mSiNextdotjs[0m, 
+[33mSiNodedotjs[0m, 
+[33mSiExpress[0m, 
+[33mSiFlask[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+[31m[1m>[0m [90m 5 
+|[0m   [33mSiGit[0m, 
+[33mSiGithub[0m, [33mSiV
+isualstudiocode[0m, 
+[33mSiDocker[0m, 
+[33mSiFigma[0m, 
+[33mSiPostman[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 6 
+|[0m   
+[33mSiTensorflow[0m, 
+[33mSiOpencv[0m, 
+[33mSiPandas[0m, 
+[33mSiMysql[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 
+|[0m } [36mfrom[0m 
+[32m"react-icons/si"[0m;
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m 
+[36mimport[0m 
+[33mSectionTitle[0m 
+[36mfrom[0m [32m"@/compo
+nents/SectionTitle/SectionT
+itle"[0m;
+  [90m 9 |[0m 
+[36mimport[0m 
+[33mFadeContent[0m 
+[36mfrom[0m [32m"@/compo
+nents/reactbits/FadeContent
+"[0m;
+  [90m10 |[0m 
+[36mimport[0m 
+[33mAnimatedContent[0m, 
+{ [33mAnimatedItem[0m } 
+[36mfrom[0m [32m"@/compo
+nents/reactbits/AnimatedCon
+tent"[0m;
+
+The export SiCss3 was not 
+found in module [project]/n
+ode_modules/react-icons/si/
+index.mjs [app-ssr] 
+(ecmascript).
+Did you mean to import 
+SiCss?
+All exports of the module 
+are statically known (It 
+doesn't have dynamic 
+exports). So it's known 
+statically that the 
+requested export doesn't 
+exist.
+
+Import trace:
+  Server Component:
+    ./src/components/About/
+About.jsx
+    ./src/app/page.js
+
+
+./src/components/About/Abou
+t.jsx:2:1
+Export SiVisualstudiocode 
+doesn't exist in target 
+module
+  [90m 1 |[0m [32m"use 
+client"[0m;
+[31m[1m>[0m [90m 2 
+|[0m [36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 3 
+|[0m   
+[33mSiJavascript[0m, 
+[33mSiPython[0m, 
+[33mSiPostgresql[0m, 
+[33mSiHtml5[0m, 
+[33mSiCss3[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+[31m[1m>[0m [90m 4 
+|[0m   [33mSiReact[0m, 
+[33mSiNextdotjs[0m, 
+[33mSiNodedotjs[0m, 
+[33mSiExpress[0m, 
+[33mSiFlask[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+[31m[1m>[0m [90m 5 
+|[0m   [33mSiGit[0m, 
+[33mSiGithub[0m, [33mSiV
+isualstudiocode[0m, 
+[33mSiDocker[0m, 
+[33mSiFigma[0m, 
+[33mSiPostman[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 6 
+|[0m   
+[33mSiTensorflow[0m, 
+[33mSiOpencv[0m, 
+[33mSiPandas[0m, 
+[33mSiMysql[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 
+|[0m } [36mfrom[0m 
+[32m"react-icons/si"[0m;
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m 
+[36mimport[0m 
+[33mSectionTitle[0m 
+[36mfrom[0m [32m"@/compo
+nents/SectionTitle/SectionT
+itle"[0m;
+  [90m 9 |[0m 
+[36mimport[0m 
+[33mFadeContent[0m 
+[36mfrom[0m [32m"@/compo
+nents/reactbits/FadeContent
+"[0m;
+  [90m10 |[0m 
+[36mimport[0m 
+[33mAnimatedContent[0m, 
+{ [33mAnimatedItem[0m } 
+[36mfrom[0m [32m"@/compo
+nents/reactbits/AnimatedCon
+tent"[0m;
+
+The export 
+SiVisualstudiocode was not 
+found in module [project]/n
+ode_modules/react-icons/si/
+index.mjs [app-client] 
+(ecmascript).
+Did you mean to import 
+SiVivaldi?
+All exports of the module 
+are statically known (It 
+doesn't have dynamic 
+exports). So it's known 
+statically that the 
+requested export doesn't 
+exist.
+
+Import trace:
+  Server Component:
+    ./src/components/About/
+About.jsx
+    ./src/app/page.js
+
+
+./src/components/About/Abou
+t.jsx:2:1
+Export SiVisualstudiocode 
+doesn't exist in target 
+module
+  [90m 1 |[0m [32m"use 
+client"[0m;
+[31m[1m>[0m [90m 2 
+|[0m [36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 3 
+|[0m   
+[33mSiJavascript[0m, 
+[33mSiPython[0m, 
+[33mSiPostgresql[0m, 
+[33mSiHtml5[0m, 
+[33mSiCss3[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+[31m[1m>[0m [90m 4 
+|[0m   [33mSiReact[0m, 
+[33mSiNextdotjs[0m, 
+[33mSiNodedotjs[0m, 
+[33mSiExpress[0m, 
+[33mSiFlask[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+[31m[1m>[0m [90m 5 
+|[0m   [33mSiGit[0m, 
+[33mSiGithub[0m, [33mSiV
+isualstudiocode[0m, 
+[33mSiDocker[0m, 
+[33mSiFigma[0m, 
+[33mSiPostman[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 6 
+|[0m   
+[33mSiTensorflow[0m, 
+[33mSiOpencv[0m, 
+[33mSiPandas[0m, 
+[33mSiMysql[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 
+|[0m } [36mfrom[0m 
+[32m"react-icons/si"[0m;
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m 
+[36mimport[0m 
+[33mSectionTitle[0m 
+[36mfrom[0m [32m"@/compo
+nents/SectionTitle/SectionT
+itle"[0m;
+  [90m 9 |[0m 
+[36mimport[0m 
+[33mFadeContent[0m 
+[36mfrom[0m [32m"@/compo
+nents/reactbits/FadeContent
+"[0m;
+  [90m10 |[0m 
+[36mimport[0m 
+[33mAnimatedContent[0m, 
+{ [33mAnimatedItem[0m } 
+[36mfrom[0m [32m"@/compo
+nents/reactbits/AnimatedCon
+tent"[0m;
+
+The export 
+SiVisualstudiocode was not 
+found in module [project]/n
+ode_modules/react-icons/si/
+index.mjs [app-ssr] 
+(ecmascript).
+Did you mean to import 
+SiVivaldi?
+All exports of the module 
+are statically known (It 
+doesn't have dynamic 
+exports). So it's known 
+statically that the 
+requested export doesn't 
+exist.
+
+Import trace:
+  Server Component:
+    ./src/components/About/
+About.jsx
+    ./src/app/page.js
+
+
+    at <unknown> (./src/com
+ponents/About/About.jsx:2:1
+)
+    at <unknown> (./src/com
+ponents/About/About.jsx:2:1
+)
+    at <unknown> (./src/com
+ponents/About/About.jsx:2:1
+)
+    at <unknown> (./src/com
+ponents/About/About.jsx:2:1
+)
